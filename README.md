@@ -24,15 +24,15 @@ A team academic infrastructure project for **CSCI 4331 – Enterprise Network** 
 *Four-node virtualized setup connecting the Nextcloud private cloud, UFW firewall/gateway, Ubuntu Linux server (DHCP & Email), and client VM.*
 
 ### 2. Private Cloud Setup (Nextcloud + MariaDB)
-![Nextcloud Dashboard](images/nextcloud-dashboard.png)
+![Nextcloud Dashboard](images/nextcloud-login-and-users.png)
 *Nextcloud deployed via Docker Compose with trusted IP domains configured and user storage quotas assigned.*
 
 ### 3. Firewall Configuration (UFW)
-![UFW Firewall Status](images/ufw-status.png)
+![UFW Firewall Status](images/ufw-firewall-rules.png)
 *Active UFW rules allowing SSH (22), HTTP (80), and HTTPS (443) while blocking unwanted streaming ports.*
 
 ### 4. Linux Server Services (DHCP & Email)
-![DHCP and Email Logs](images/dhcp-email-test.png)
+![DHCP and Email Logs](images/dhcp-lease-logs.png)
 *Verification of ISC DHCP lease assignment and local SMTP/IMAP mail delivery via Postfix and Dovecot.*
 
 ### 5. Postfix Email Test via Telnet
