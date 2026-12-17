@@ -3,7 +3,14 @@
 **Institution:** Kulliyyah of Information and Communication Technology (KICT), International Islamic University Malaysia (IIUM)  
 **Course:** CSCI 4331 – Enterprise Network (Semester 2, 2024/2025)  
 **Section:** 1 (Project 2)  
-**Author / Portfolio Owner:** Muhammad Afnan Hariz Bin Abdul Kahar  
+**Author:** 
+1. Muhammad Afnan Hariz Bin Abdul Kahar 
+2. Abdullah Alwafi Bin Mohd Aminudin
+3. Aiman Kamil Bin Zainuddin
+4. Muhammad Uzair Bin Mohammad Zakir
+5. Eimran Hakeem Bin Uda Iskandar
+6. Umar Bin Fauzan
+7. Ahmad Fahmi Bin Mohd Zaki  
 **Lecturer:** Dr. Zainab Senan Mahmod Attar Bashi  
 
 ---
