@@ -17,4 +17,26 @@ A team academic infrastructure project for **CSCI 4331 – Enterprise Network** 
 * **Group Members:** Abdullah Alwafi Bin Mohd Aminudin, Aiman Kamil Bin Zainuddin, Muhammad Afnan Hariz Bin Abdul Kahar, Muhammad Uzair Bin Mohammad Zakir, Eimran Hakeem Bin Uda Iskandar, Umar Bin Fauzan, Ahmad Fahmi Bin Mohd Zaki
 * **Lecturer:** Dr. Zainab Senan Mahmod Attar Bashi
 
+## Screenshots & Lab Results
+
+### 1. Network Topology
+![Network Topology Diagram](images/network-topology.png)
+*Four-node virtualized setup connecting the Nextcloud private cloud, UFW firewall/gateway, Ubuntu Linux server (DHCP & Email), and client VM.*
+
+### 2. Private Cloud Setup (Nextcloud + MariaDB)
+![Nextcloud Dashboard](images/nextcloud-dashboard.png)
+*Nextcloud deployed via Docker Compose with trusted IP domains configured and user storage quotas assigned.*
+
+### 3. Firewall Configuration (UFW)
+![UFW Firewall Status](images/ufw-status.png)
+*Active UFW rules allowing SSH (22), HTTP (80), and HTTPS (443) while blocking unwanted streaming ports.*
+
+### 4. Linux Server Services (DHCP & Email)
+![DHCP and Email Logs](images/dhcp-email-test.png)
+*Verification of ISC DHCP lease assignment and local SMTP/IMAP mail delivery via Postfix and Dovecot.*
+
+### 5. Postfix Email Test via Telnet
+![Postfix Telnet Email Test](images/postfix-telnet-test.png)
+*Verification of local SMTP mail submission and delivery on the Linux mail server (`enterprise.local`) using Telnet and Postfix/Dovecot (`Maildir`).*
+
 > **Note:** Sensitive credentials, live keys, and heavy virtual machine disk images are excluded from this repository.
